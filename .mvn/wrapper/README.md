@@ -93,7 +93,7 @@ USE olympic_medals;
 ```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/olympic_medals
 spring.datasource.username=root
-spring.datasource.password=your_password
+spring.datasource.password=my_password
 
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 
@@ -192,7 +192,7 @@ Créer le JAR :
 Exécuter :
 
 ```bash
-java -jar target/nom-du-projet.jar
+java -jar target/olympic-medals.jar
 ```
 
 ---
@@ -215,20 +215,8 @@ java -jar target/nom-du-projet.jar
 
 ---
 
-
-
-MySQL non reconnu :
-Ajouter MySQL dans le PATH
-
-Erreur de connexion MySQL :
-
 * Vérifier username/password
 * Vérifier que MySQL est démarré
-
-Port 3306 non actif :
-
-
-
 ---
 
 ## Outils utilisés
